@@ -1,0 +1,176 @@
+[
+    {
+        "type": "config",
+        "data": {
+            "title": "Hector CV",
+            "theme": "default_template.html",
+            "extra_data": {
+                "font-family": "Open Sans",
+                "font-type": "sans-serif",
+                "font-url": "https://fonts.googleapis.com/css?family=Open+Sans"
+            }
+        }
+    },
+    {
+        "type": "section",
+        "size": "8",
+        "data": [
+            {
+                "type": "intro",
+                "data": "Hector Pulido"
+            },
+            {
+                "type": "description",
+                "data": "<b>Backend developer, AI enthusiast, Mechatronic Engineer, Math MSC (2023)</b>"
+            },
+            {
+                "type": "description",
+                "data": "I'm just a simple <b>Computational math</b> MSC student, <b>Mechatronic engineer</b>, <b>backend developer</b>, <b>#MachineLearning</b> and <b>#Gamedev</b> lover, I have delusion of youtuber and now streamer, There is no challenge big enough not to try, My code will change the world some day."
+            },
+
+            {
+                "type": "title",
+                "data": "{i fas fa-star} Achievements and Experience"
+            },
+            {
+                "type": "achievement",
+                "data": {
+                    "title": "{i fas fa-briefcase} Backend developer at Platzi",
+                    "list": [
+                        "B2C & B2B EdTech web software, more than 3 million students.",
+                        "Microservices creation, ETLs, Abstract libraries, etc.",
+                        "Tech stack: Django/Python, Actix/Rust, also Kafka, Celery, GraphQL and elastic search."
+                    ],
+                    "data_range": "August 2020 - Now"
+                }
+            },
+            {
+                "type": "achievement",
+                "data": {
+                    "title": "{i fas fa-briefcase} Senior Software Engineer at Finsocial",
+                    "list": [
+                        "Fast iteration in Fintech web software, more than 300.000 users.",
+                        "Team management, recluitment and Growth.",
+                        "Tech stack: PHP, MYSQL, Django/Python, Pytorch data stack.",
+                        "Leader of the migration to django microservices.",
+                        "Mixed role between Backend and Data scientist, from Junior to Senior in 1 Year."
+                    ],
+                    "data_range": "August 2020 - Now"
+                }
+            },
+            {
+                "type": "achievement",
+                "data": {
+                    "title": "{i fas fa-briefcase} Freelance software developer",
+                    "list": [
+                        "Web, videogames, Machine learning, Android development, etc.",
+                        "Software development with C# / MYSQL / PYTHON / AWS / Unity."
+                    ],
+                    "data_range": "January 2017 - February 2019"
+                }
+            },
+            {
+                "type": "achievement",
+                "data": {
+                    "title": "{i fas fa-paint-brush} 14.000+ Youtube Subscribers",
+                    "list": [
+                        "AI, Gamedev, Software development an other topics."
+                    ],
+                    "data_range": "January 2018 - Now"
+                }
+            },
+            {
+                "type": "achievement",
+                "data": {
+                    "title": "{i fas fa-graduation-cap} Mechatronic Engineering, Universidad Autónoma Del Caribe, Barranquilla Colombia",
+                    "list": [
+                        "Honorable mention: Classification of data obtained through multisensorial devices for use in flexible Machine Learning platform with the ability to diagnose diseases."
+                    ],
+                    "data_range": "June 2015 - September 2019"
+                }
+            },
+            {
+                "type": "title",
+                "data": "{i fas fa-keyboard} Related open source projects"
+            },
+            {
+                "type": "achievement",
+                "data": {
+                    "title": "{i fas fa-robot} Evolutionary Neural Networks (C#, Unity)",
+                    "list": [
+                        "This is a <b>machine learning</b> project made in Unity3d and C#, using <b>neural networks and genetic algorithms</b> to create autonomous intelligences in video games."
+                    ],
+                    "url": "https://github.com/HectorPulido/Evolutionary-Neural-Networks-on-unity-for-bots"
+                }
+            }
+
+
+            
+        ]
+    },
+    {
+    
+        "type": "section",
+        "size": "4",
+        "data": [
+            {
+                "type": "unorderedList",
+                "data": {
+                    "title": "{i fas fa-book} Contact",
+                    "list": [
+                        "{i fas fa-phone} +57 999999999",
+                        "<a href='mailto:aaaaaaaaa@gmail.com'>{i fas fa-envelope} aaaaaaaaa@gmail.com</a>",
+                        "<a href='https://github.com/HectorPulido'>{i fab fa-github} Github (HectorPulido)</a>",
+                        "<a href='https://www.youtube.com/channel/UCS_iMeH0P0nsIDPvBaJckOw'>{i  fab fa-youtube} Youtube (Hector Pulido)</a>",
+                        "<a href='https://twitter.com/Hector_Pulido_'>{i fab fa-twitter} Twitter (@Hector_Pulido_)</a>"
+                    ]
+                }
+            },
+            {
+                "type": "unorderedList",
+                "data": {
+                    "title": "{i fas fa-magic} Tech Stack",
+                    "list": [
+                        "Backend with Python; Django stack",
+                        "Backend with Rust; Actix stack",
+                        "SQL with Postgresql, NoSQL with Mongo",
+                        "Linux, AWS and Docker",
+                        "Regex fan (unstructured data)",
+                        "Applied mathematics",
+                        "ML/DS with Python:",
+                        "Pandas, Numpy, Matplotlib, Pytorch",
+                        "Unity3d"
+                    ]
+                }
+            },
+            {
+                "type": "unorderedList",
+                "data": {
+                    "title": "{i fas fa-globe-europe} Languages",
+                    "list": [
+                        "Spanish (<b>Native</b>)",
+                        "English (<b>Profesional profiency</b>)"
+                    ]
+                }
+            },
+            {
+                "type": "unorderedList",
+                "data": {
+                    "title": "{i fas fa-fire} Soft Skill",
+                    "list": [
+                        "I like to learn about complex topics.",
+                        "I can learn about new technologies and techniques very quickly.",
+                        "I can speak in public and transmit ideas easily.",
+                        "I love to teach and mentor what I know.",
+                        "I have a tendency to lead.",
+                        "I have a strong personal brand."
+                    ]
+                }
+            }
+        ]
+    }
+
+
+
+    
+]
